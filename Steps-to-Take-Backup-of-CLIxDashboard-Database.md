@@ -9,3 +9,4 @@ This page describes steps to take backup of all data from postgres database asso
    - cat SchoolDashboardDump_<some_datetime>.sql | docker exec -i clix_dashboard_postgres psql -d clix_dashboard_db -U admin_clixdata 
 
 Note: After restoring data, we need to create logins using steps outlined [here](https://github.com/Pardhu448/clix_dashboard_backend/wiki/Login-for-Newly-Synced-Schools).
+Reference: [GitHub Link](https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgresql-database)
