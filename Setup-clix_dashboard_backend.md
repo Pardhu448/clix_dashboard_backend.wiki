@@ -10,3 +10,4 @@ Following are the steps involved in setting up backend part of CLIx_dashboard.
 8. Add admin user using clix_dashboard_backend.py script run 'flask create_admin --username admin_clixdata'
 9. Our postgres DB is now initialised and you can stop 'db_potgres' service now 
 
+Note: After this step, it is best to use '--build' argument when setting up actual containers. As we may get alembic versioning errors otherwise.
