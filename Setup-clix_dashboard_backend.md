@@ -1,6 +1,6 @@
-Following are the steps involved in setting up backend part of CLIx_dashboard.
+Following are the steps involved in setting up backend part of CLIxDashboard.
 
-1. Move to 'CLIx_dashboard' directory and Start postgres db service from 'docker-compose.yml' file. Use 'docker-compose up db_postgres' command
+1. Move to 'CLIxDashboard' directory and Start postgres db service from 'docker-compose.yml' file. Use 'docker-compose up db_postgres' command
 2. Move into 'clix_dashboard_backend' folder and create a python virtual environment using 'python3 -m venv clix_env' (don't change name of venv, as we will be ignoring it .gitignore list)
 3. (step in case we are resetting already existing postgres db) Remove migrations and pg_data folders using sudo privilages, if they already exist.
 4. Enter python virtual env using 'source clix_env/bin/activate'
