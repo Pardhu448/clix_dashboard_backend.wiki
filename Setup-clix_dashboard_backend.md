@@ -9,7 +9,6 @@ Following are the steps involved in setting up backend part of CLIxDashboard.
 7. Initialize db using 'flask db init'
 8. Migrate db structure from flask to postgres db using 'flask db migrate'
 9. Apply migrations to the db using 'flask db upgrade'
-10. Add admin user using clix_dashboard_backend.py script run 'flask create_admin --username admin_clixdata'
-11.Our postgres DB is now initialised and you can stop 'db_potgres' service now 
+10. Add admin user using clix_dashboard_backend.py script run 'flask create_admin --username admin_clixdata'11.Our postgres DB is now initialised and you can stop 'db_potgres' service now 
 
 Note: After this step, it is best to use '--build' argument when setting up clix_dashboard_backend container. As we may get alembic versioning errors otherwise.
